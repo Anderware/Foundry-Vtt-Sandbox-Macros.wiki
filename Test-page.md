@@ -29,4 +29,4 @@ $12<br/>
 &emsp;ceil($14*1.5):Excellent hit(Damage $16) in area $15,<br/>
 &emsp;ceil($14*1.75):Extraordinary hit(Damage $16) in area $15,<br/>
 &emsp;$14*2: Perfect hit(Damage $13) in Designated Target area or area $15<br/>
-&&</td><td>Has Dialog</td><td style="font-family:monospace">true</td></tr><tr><td>Dialog Panel</td><td style="font-family:monospace">MULTIPANEL_MODIFIERS</td><td></td><td style="font-family:monospace"></td></tr>````
+&&</td><td>Has Dialog</td><td style="font-family:monospace">true</td></tr><tr><td>Dialog Panel</td><td style="font-family:monospace">MULTIPANEL_MODIFIERS</td><td></td><td style="font-family:monospace"></td></tr>
